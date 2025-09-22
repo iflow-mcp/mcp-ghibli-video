@@ -1,5 +1,5 @@
 {
-  "name": "@openmcprouter/mcp-server-ghibli-video",
+  "name": "@iflow-mcp/mcp-ghibli-video",
   "version": "0.1.0",
   "description": "ghibli mcp video server",
   "private": false,
